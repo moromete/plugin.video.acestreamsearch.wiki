@@ -1,0 +1,1 @@
+[AceStream_MOD_ver3-3.1.48.0-armv7.apk](https://moromete.github.io/repository.moromete.addons/plugin.video.acestreamsearch/AceStream_MOD_ver3-3.1.48.0-armv7.apk)
